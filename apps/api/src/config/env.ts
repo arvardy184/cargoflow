@@ -10,6 +10,9 @@ const envSchema = z.object({
     .int()
     .positive()
     .default(8 * 60 * 60),
+  AI_SERVICE_URL: z.string().url().default('http://127.0.0.1:8000'),
+  AI_SERVICE_TOKEN: z.string().min(32).optional(),
+  AI_EXTRACTION_MODE: z.enum(['baseline', 'llm']).default('baseline'),
   WEB_ORIGIN: z.string().default('http://localhost:3000'),
   COOKIE_SECURE: z
     .enum(['true', 'false'])

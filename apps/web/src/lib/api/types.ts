@@ -4,7 +4,7 @@ export type Role = 'ADMIN' | 'OPERATIONS';
 export type ShipmentStatus = 'DRAFT' | 'BOOKED' | 'IN_TRANSIT' | 'DELIVERED';
 export type ContainerType = 'DRY_20' | 'DRY_40' | 'HIGH_CUBE_40' | 'REEFER_20' | 'REEFER_40';
 export type DeliveryPerformance = 'ON_TIME' | 'LATE';
-export type AuditEntityType = 'SHIPMENT' | 'CUSTOMER' | 'CONTAINER';
+export type AuditEntityType = 'SHIPMENT' | 'CUSTOMER' | 'CONTAINER' | 'DOCUMENT';
 export type AuditAction = 'CREATE' | 'UPDATE' | 'STATUS_CHANGE';
 export type EditableShipmentField =
   'customerId' | 'containerId' | 'origin' | 'destination' | 'estimatedDeliveryAt' | 'notes';

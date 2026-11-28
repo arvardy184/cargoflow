@@ -49,7 +49,7 @@ type EditableValues = Pick<Shipment, EditableShipmentField>;
  *  - no gap locks are taken, so concurrent creates for different containers cannot deadlock
  *    (a locking read at REPEATABLE READ would gap-lock the empty index range and deadlock).
  */
-const CONTAINER_ASSIGNMENT_TX = {
+export const CONTAINER_ASSIGNMENT_TX = {
   isolationLevel: Prisma.TransactionIsolationLevel.ReadCommitted,
 } as const;
 
@@ -123,49 +123,58 @@ export class ShipmentsService {
   // ------------------------------------------------------------------------------------------
 
   async create(dto: CreateShipmentDto, actor: AuthenticatedUser) {
+    const shipmentId = await this.prisma.$transaction(
+      (tx) => this.createInTransaction(tx, dto, actor),
+      CONTAINER_ASSIGNMENT_TX,
+    );
+    return this.findById(shipmentId, actor);
+  }
+
+  /** The caller owns a READ COMMITTED transaction covering shipment, event and audit. */
+  async createInTransaction(
+    tx: Prisma.TransactionClient,
+    dto: CreateShipmentDto,
+    actor: AuthenticatedUser,
+  ) {
     const now = this.clock.now();
     const eta = new Date(dto.estimatedDeliveryAt);
     assertValidRoute(dto.origin, dto.destination);
     assertEtaInFuture(eta, now);
 
-    const shipmentId = await this.prisma.$transaction(async (tx) => {
-      await this.assertCustomerExists(tx, dto.customerId);
-      await this.lockAvailableContainer(tx, dto.containerId);
-      const shipmentNumber = await this.nextShipmentNumber(tx, now);
+    await this.assertCustomerExists(tx, dto.customerId);
+    await this.lockAvailableContainer(tx, dto.containerId);
+    const shipmentNumber = await this.nextShipmentNumber(tx, now);
 
-      const shipment = await tx.shipment.create({
-        data: {
-          shipmentNumber,
-          customerId: dto.customerId,
-          containerId: dto.containerId,
-          origin: dto.origin,
-          destination: dto.destination,
-          estimatedDeliveryAt: eta,
-          notes: dto.notes ?? null,
-          status: ShipmentStatus.DRAFT,
-          createdById: actor.id,
-        },
-      });
-      await tx.shipmentEvent.create({
-        data: {
-          shipmentId: shipment.id,
-          previousStatus: null,
-          newStatus: ShipmentStatus.DRAFT,
-          changedById: actor.id,
-          remarks: 'Shipment created',
-        },
-      });
-      await this.audit.record(tx, {
-        actorId: actor.id,
-        entityType: AuditEntityType.SHIPMENT,
-        entityId: shipment.id,
-        action: AuditAction.CREATE,
-        afterData: toSnapshot(shipment, SNAPSHOT_FIELDS),
-      });
-      return shipment.id;
-    }, CONTAINER_ASSIGNMENT_TX);
-
-    return this.findById(shipmentId, actor);
+    const shipment = await tx.shipment.create({
+      data: {
+        shipmentNumber,
+        customerId: dto.customerId,
+        containerId: dto.containerId,
+        origin: dto.origin,
+        destination: dto.destination,
+        estimatedDeliveryAt: eta,
+        notes: dto.notes ?? null,
+        status: ShipmentStatus.DRAFT,
+        createdById: actor.id,
+      },
+    });
+    await tx.shipmentEvent.create({
+      data: {
+        shipmentId: shipment.id,
+        previousStatus: null,
+        newStatus: ShipmentStatus.DRAFT,
+        changedById: actor.id,
+        remarks: 'Shipment created',
+      },
+    });
+    await this.audit.record(tx, {
+      actorId: actor.id,
+      entityType: AuditEntityType.SHIPMENT,
+      entityId: shipment.id,
+      action: AuditAction.CREATE,
+      afterData: toSnapshot(shipment, SNAPSHOT_FIELDS),
+    });
+    return shipment.id;
   }
 
   async update(id: string, dto: UpdateShipmentDto, actor: AuthenticatedUser) {

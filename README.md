@@ -191,3 +191,34 @@ The same flow with `curl` is in [API.md](docs/API.md#example-workflow-create--bo
 [ERD](docs/ERD.md) · [API guide](docs/API.md) · [Test plan](docs/TEST_PLAN.md) ·
 [ADR 0001](docs/ADR/0001-nestjs-modular-monolith.md) · [ADR 0002](docs/ADR/0002-mysql-and-prisma.md) ·
 [ADR 0003](docs/ADR/0003-transition-and-audit-consistency.md)
+
+## Bill of lading review
+
+The **Documents** inbox accepts synthetic bills, extracts embedded text or runs OCR, and shows each extracted field with page evidence. Operators can correct values, approve or reject the bill, and explicitly create a draft for one matching container. The original extraction remains available alongside corrections. The held-out benchmark recovered 392/400 fields and 32/40 entire bills correctly. [Research](docs/research/DOCUMENT_INTELLIGENCE.md) · [Measured results](docs/research/EVALUATION_REPORT.md)
+
+### Run document extraction
+
+Use the existing MySQL, Node and pnpm setup above. The parser requires Linux (WSL2 works), Python 3.11–3.13, uv and Tesseract with English language data. The normal application can start without the parser. To use Documents, run the following from the repository root in a shell with the application's database configuration already set. Share the generated token with both processes through the environment.
+
+```bash
+pnpm install --frozen-lockfile
+pnpm --filter @cargoflow/api db:deploy
+export AI_SERVICE_TOKEN="$(openssl rand -hex 32)"
+(cd apps/ai-service && uv sync --frozen && uv run --frozen uvicorn cargo_ai.api:app --host 127.0.0.1 --port 8000) &
+pnpm dev
+```
+
+For an initialized demo database, sign in with an existing demo account. A fresh, disposable database needs the standard demo seed. The seed clears existing application records.
+
+### Two-minute demo
+
+1. Open **Documents → Upload document** and choose `apps/ai-service/benchmark/example.pdf`. Click **Extract fields**.
+2. Inspect the first-page image and source lines. The sample contains two printed container numbers, including an invalid check digit, and no ETA. The API blocks approval while required checks fail.
+3. For a synthetic demonstration, replace the shipper with a registered demo customer and the container list with an available demo container number. Save corrections, compare the original evidence and check the history. In operational review, corrections must reflect verified source information.
+4. Approve the extraction. Select the matching customer and container, enter a future shipment ETA, and click **Create draft**. Open the draft and inspect its creation event. The document history records the reviewer and the explicit selections.
+
+### Engineering discussion points
+
+- A shipment audit failure rolls back the draft, event, sequence number and document claim in one READ COMMITTED transaction.
+- The benchmark distinguishes completeness (40/40) from correctness (32/40). A plausible but incorrect company name can survive deterministic checks.
+- Original evidence survives edits. A versioned claim protects both a concurrent human decision and completion from an expired parser worker.

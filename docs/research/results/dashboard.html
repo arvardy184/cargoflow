@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CargoFlow extraction benchmark</title>
+<style>body{font:17px/1.5 system-ui;color:#163345;max-width:55rem;margin:auto;padding:2rem}
+th,td{padding:.35rem;text-align:left}meter{width:clamp(4rem,20vw,16rem)}small{color:#456}</style>
+<main><h1>Bill of lading extraction</h1><p>label-parser-v1 · 40 held-out documents · fictional-bol-v1.1</p>
+<h2>Exact match by field</h2><table><thead><tr><th>Field</th><th colspan="2">Exact match</th></tr></thead><tbody><tr><th>documentNumber</th><td><meter min='0' max='1' value='1.0'></meter></td><td>100.0%</td></tr><tr><th>shipperName</th><td><meter min='0' max='1' value='1.0'></meter></td><td>100.0%</td></tr><tr><th>consigneeName</th><td><meter min='0' max='1' value='0.95'></meter></td><td>95.0%</td></tr><tr><th>originPort</th><td><meter min='0' max='1' value='1.0'></meter></td><td>100.0%</td></tr><tr><th>destinationPort</th><td><meter min='0' max='1' value='1.0'></meter></td><td>100.0%</td></tr><tr><th>containerNumbers</th><td><meter min='0' max='1' value='1.0'></meter></td><td>100.0%</td></tr><tr><th>grossWeight</th><td><meter min='0' max='1' value='1.0'></meter></td><td>100.0%</td></tr><tr><th>weightUnit</th><td><meter min='0' max='1' value='1.0'></meter></td><td>100.0%</td></tr><tr><th>documentDate</th><td><meter min='0' max='1' value='1.0'></meter></td><td>100.0%</td></tr><tr><th>estimatedDeliveryAt</th><td><meter min='0' max='1' value='0.85'></meter></td><td>85.0%</td></tr></tbody></table>
+<h2>Document outcomes</h2><p>80% fully correct · 100% routed to review · 0% failed</p>
+<p>Mean 0.227 s · p95 0.317 s per extraction.</p>
+<small>Run completed 2026-11-28T16:59:56.991792+00:00. Source data and error counts are in the <a href="baseline.json">evaluation JSON</a>.</small></main></html>

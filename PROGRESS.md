@@ -1,10 +1,25 @@
 # CargoFlow — Implementation Progress
 
-_Last updated: 2026-11-25_
+_Last updated: 2026-11-28_
 
 Requirements: `docs/SPEC.md`.
 
-## Done (verified)
+## Sprint 1 plan — document intelligence
+
+1. Pin the parser dependencies, build bounded PDF/image extraction and capture field evidence.
+2. Generate synthetic bills and freeze a family-held-out benchmark with measured routing and latency.
+3. Add authenticated document storage, versioned review and atomic draft creation to the existing API.
+4. Wire the inbox and review screens, exercise the full workflow, then record results and limitations.
+
+## Sprint 1 delivery
+
+- Added the FastAPI parser and provider boundary, private document storage, versioned NestJS review and atomic draft creation, and the Next.js inbox/upload/review screens.
+- Measured 98% field exact match and 80% fully correct documents on 40 held-out bills from the 100-document corpus. All 40 were routed to review. Mean extraction took 0.2267 s, p95 0.3173 s. One incorrect bill passed every deterministic field check.
+- Established the unchanged baseline locally at `0a279c9`: 98 API units, 67 MySQL integrations, 54 web units and 2 browser tests. Post-change local runs passed 98 API units, 73 MySQL integrations, 57 web units, 3 browser tests and 14 Python tests. The new suites exercise document authorization, concurrency, rollback, OCR, metrics and the live browser workflow. Lint, type checks, formatting and both production builds passed.
+- Reproduction, error analysis, scope and benchmark artifacts are in [the report](docs/research/EVALUATION_REPORT.md). The [README](README.md#two-minute-demo) contains the demo steps.
+- Pending research: authorized real-provider comparison and independent human reviewer pilot. The mock is an offline contract fixture. First-page raster preview and one selected container per document are deliberate sprint limits.
+
+## Core baseline (previously verified)
 
 - Monorepo foundation: pnpm workspace, Prettier, EditorConfig, `.gitignore`, `docker-compose.yml` (MySQL 8.4 on host port 3307), `infrastructure/mysql/init` (creates `cargoflow_test`).
 - `apps/api` (NestJS 11, Prisma 6.19, TS 5.9 strict):

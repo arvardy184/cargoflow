@@ -6,6 +6,7 @@ import { ShipmentsService } from './shipments.service';
 @Module({
   imports: [AuditModule],
   controllers: [ShipmentsController],
+  exports: [ShipmentsService],
   providers: [ShipmentsService],
 })
 export class ShipmentsModule {}

@@ -17,6 +17,7 @@ const ENTITY_LABEL: Record<AuditEntityType, string> = {
   SHIPMENT: 'Shipment',
   CUSTOMER: 'Customer',
   CONTAINER: 'Container',
+  DOCUMENT: 'Document',
 };
 
 function EntityCell({ entry }: { entry: AuditLogEntry }) {

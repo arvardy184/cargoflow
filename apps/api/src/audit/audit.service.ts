@@ -67,20 +67,21 @@ export class AuditService {
     return paginated(data, total, query);
   }
 
-  /** Resolves human-readable labels (shipment number, company name…) in at most 3 queries. */
+  /** Resolves human-readable labels (shipment number, company name…) in batched queries. */
   private async resolveEntityLabels(
     rows: { entityType: AuditEntityType; entityId: string }[],
   ): Promise<Map<string, string>> {
     const idsFor = (type: AuditEntityType) => [
       ...new Set(rows.filter((r) => r.entityType === type).map((r) => r.entityId)),
     ];
-    const [shipmentIds, customerIds, containerIds] = [
+    const [shipmentIds, customerIds, containerIds, documentIds] = [
       idsFor(AuditEntityType.SHIPMENT),
       idsFor(AuditEntityType.CUSTOMER),
       idsFor(AuditEntityType.CONTAINER),
+      idsFor(AuditEntityType.DOCUMENT),
     ];
 
-    const [shipments, customers, containers] = await Promise.all([
+    const [shipments, customers, containers, documents] = await Promise.all([
       shipmentIds.length
         ? this.prisma.shipment.findMany({
             where: { id: { in: shipmentIds } },
@@ -99,12 +100,19 @@ export class AuditService {
             select: { id: true, containerNumber: true },
           })
         : [],
+      documentIds.length
+        ? this.prisma.document.findMany({
+            where: { id: { in: documentIds } },
+            select: { id: true, filename: true },
+          })
+        : [],
     ]);
 
     const labels = new Map<string, string>();
     shipments.forEach((s) => labels.set(`SHIPMENT:${s.id}`, s.shipmentNumber));
     customers.forEach((c) => labels.set(`CUSTOMER:${c.id}`, c.companyName));
     containers.forEach((c) => labels.set(`CONTAINER:${c.id}`, c.containerNumber));
+    documents.forEach((d) => labels.set(`DOCUMENT:${d.id}`, d.filename));
     return labels;
   }
 }

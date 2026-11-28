@@ -9,3 +9,9 @@ apps/web/playwright-report
 apps/web/next-env.d.ts
 # Requirements source, kept exactly as provided
 docs/SPEC.md
+.venv
+apps/ai-service/generated
+apps/ai-service/uv.lock
+# Byte-stable serialized outputs from the benchmark commands
+apps/ai-service/benchmark/manifest.json
+docs/research/results

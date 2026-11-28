@@ -59,6 +59,7 @@ export async function createTestApp(envOverrides: Record<string, string> = {}): 
 /** Deletes all rows in foreign-key order. */
 export async function resetDatabase(prisma: PrismaService): Promise<void> {
   await prisma.$transaction([
+    prisma.document.deleteMany(),
     prisma.auditLog.deleteMany(),
     prisma.shipmentEvent.deleteMany(),
     prisma.shipment.deleteMany(),

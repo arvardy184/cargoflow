@@ -144,6 +144,7 @@ async function main(): Promise<void> {
   await prisma.$transaction(
     async (tx) => {
       // Wipe in FK-safe order.
+      await tx.document.deleteMany();
       await tx.auditLog.deleteMany();
       await tx.shipmentEvent.deleteMany();
       await tx.shipment.deleteMany();

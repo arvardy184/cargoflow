@@ -110,3 +110,10 @@ had not run on GitHub at the time of writing: the repository had no commits or r
 - E2E covers the main happy path and one authorization case, not every page.
 - The E2E test creates data in the development database; re-run the seed to reset it.
 - Visual regression is not automated.
+
+## Document workflow coverage
+
+- Python tests exercise normalization, source grounding, mixed and scanned PDFs, PNG/JPEG OCR, invalid dimensions, page limits, service authentication, malformed input, provider failures and timeouts, scoring and seed reproducibility.
+- MySQL integration tests exercise duplicate bytes and bill numbers, scoped file access, required corrections, unauthorized decisions, rejection, failed processing and retry, competing approvals and drafts, and rollback after a shipment audit failure.
+- Web component tests exercise file validation and server errors, evidence rendering, correction submission and read-only approved fields. The Playwright smoke runs a development PDF through the real parser, then corrects, approves, selects a registered customer/container and creates a shipment.
+- Run `cd apps/ai-service && uv sync --frozen && uv run --frozen ruff check cargo_ai benchmark tests && uv run --frozen pytest -q`. Start the authenticated AI service as in the README before running `pnpm test:e2e`. E2E consumes demo records. Use an isolated, seeded database. Run integration tests against a separate database ending in `_test`. CI supplies disposable MySQL instances and uses no paid provider.
