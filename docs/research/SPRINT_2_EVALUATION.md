@@ -1,6 +1,6 @@
 # Sprint 2 · Deskew evaluation
 
-Sprint 2 is stacked on [PR #1](https://github.com/arvardy184/cargoflow/pull/1) at `0205ef3`. The [one-page scope](SPRINT_2_SCOPE.md) sets the acceptance rules. The hypothesis is that correcting small rotations before OCR reduces ETA transcription errors. [Tesseract preprocessing guide](https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html#rotation--deskewing)
+Sprint 2 began from Sprint 1 at `0205ef3`. PR #2 now targets `main`, which includes the Sprint 1 merge. The [one-page scope](SPRINT_2_SCOPE.md) sets the acceptance rules. The hypothesis is that correcting small rotations before OCR reduces ETA transcription errors. [Sprint 1 PR](https://github.com/arvardy184/cargoflow/pull/1) · [Tesseract preprocessing guide](https://tesseract-ocr.github.io/tessdoc/ImproveQuality.html#rotation--deskewing)
 
 ## Protocol
 

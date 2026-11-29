@@ -1,6 +1,6 @@
 # CargoFlow Sprint 2 · Deskew OCR
 
-**Target.** Deskew sebelum OCR harus memperbaiki transkripsi ETA pada scan miring. Referensi Sprint 1: 392/400 field persis, 32/40 bill seluruhnya benar, 34/40 ETA persis, dan 40/40 masuk review. Enam kesalahan ETA muncul pada JPEG miring. Sprint 2 bertumpu pada head PR #1 selama PR tersebut masih draft. [PR #1](https://github.com/arvardy184/cargoflow/pull/1) · [Laporan Sprint 1](EVALUATION_REPORT.md)
+**Target.** Deskew sebelum OCR harus memperbaiki transkripsi ETA pada scan miring. Referensi Sprint 1 mencatat 392/400 field persis, 32/40 bill seluruhnya benar, 34/40 ETA persis, dan 40/40 masuk review. Enam kesalahan ETA muncul pada JPEG miring. PR Sprint 2 menargetkan `main` setelah Sprint 1 merge. [PR #1](https://github.com/arvardy184/cargoflow/pull/1) · [Laporan Sprint 1](EVALUATION_REPORT.md)
 
 | Prioritas | Pekerjaan                                                                                                                                                                               |
 | --------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
