@@ -1,8 +1,16 @@
 # CargoFlow — Implementation Progress
 
-_Last updated: 2026-11-28_
+_Last updated: 2026-11-29_
 
 Requirements: `docs/SPEC.md`.
+
+## Sprint 2 delivery · OCR deskew
+
+- Stacked on the draft Sprint 1 PR at `0205ef3`. Reproduced the historical baseline before changing OCR and froze two new development and two new holdout layout families with a balanced raster design.
+- On the new holdout, deskew improved exact fields from 367/400 to 392/400, exact ETAs from 26/40 to 34/40 and fully correct bills from 16/40 to 33/40. The legacy set recovered all six ETA errors. Both arms sent all 80 held-out bills to review, with zero extraction failures or populated missing fields.
+- Baseline remains the default after two consignee regressions on the new holdout. The bounded candidate is available locally through `AI_OCR_PREPROCESSING=deskew-v1`. The operator still reviews page evidence and approves the current version before creating a transactional draft.
+- Local verification passed 18 Python tests, 98 API unit tests, 57 web unit tests, 73 MySQL integration tests and 3 Playwright tests. Integration and browser tests used a disposable test database.
+- [One-page scope](docs/research/SPRINT_2_SCOPE.md) · [Results and reproduction](docs/research/SPRINT_2_EVALUATION.md)
 
 ## Sprint 1 plan — document intelligence
 
