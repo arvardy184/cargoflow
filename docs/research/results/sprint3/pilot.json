@@ -1,0 +1,561 @@
+{
+  "schemaVersion": 1,
+  "appRevision": "1fbdcc535d0df0425ca47a93904933a8074df924",
+  "extractionModel": "label-parser-v1",
+  "source": "Synthetic raster PDF bills in a local isolated demo",
+  "exploratoryRound": [
+    {
+      "id": "A",
+      "mode": "manual",
+      "pair": "lurus",
+      "seconds": 41.366,
+      "wrongFields": [
+        "customer",
+        "origin",
+        "destination",
+        "eta"
+      ]
+    },
+    {
+      "id": "B",
+      "mode": "ocr",
+      "pair": "lurus",
+      "seconds": 112.151,
+      "wrongFields": []
+    },
+    {
+      "id": "C",
+      "mode": "ocr",
+      "pair": "miring",
+      "seconds": 88.681,
+      "wrongFields": []
+    },
+    {
+      "id": "D",
+      "mode": "manual",
+      "pair": "miring",
+      "seconds": 193.092,
+      "wrongFields": []
+    }
+  ],
+  "cases": [
+    {
+      "id": "O1-0",
+      "slot": 1,
+      "mode": "manual",
+      "practice": true,
+      "pair": "latihan",
+      "layoutFamily": 0,
+      "rotationDegrees": 0,
+      "file": "bill-O1-0.pdf",
+      "sha256": "66a714216010f54aa157bdb4b652a2ba433f271f9db63fc70f521b7e73e9ea6b",
+      "documentNumber": "FBL-8610",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Arunika Niaga Sejahtera",
+        "container": "FICU8601100",
+        "origin": "Port Aster",
+        "destination": "Port Fern",
+        "eta": "2026-12-27T10:00:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:10:55.046Z",
+        "shipmentNumber": "CF-2026-00041",
+        "savedAt": "2026-11-29T14:12:24.897Z",
+        "fields": {
+          "customer": "PT Arunika Niaga Sejahtera",
+          "container": "FICU8601100",
+          "origin": "Port Aster",
+          "destination": "Port Fern",
+          "eta": "2026-12-27T03:00:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O1-1",
+      "slot": 1,
+      "mode": "ocr",
+      "practice": true,
+      "pair": "latihan",
+      "layoutFamily": 0,
+      "rotationDegrees": 0,
+      "file": "bill-O1-1.pdf",
+      "sha256": "aa521ebfc009158823957e95b34a8b538609ac95f309c7a950a0137d02df3e84",
+      "documentNumber": "FBL-8611",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Bahtera Sentosa Distribusi",
+        "container": "FICU8601115",
+        "origin": "Port Fern",
+        "destination": "Port Lumen",
+        "eta": "2026-12-28T11:10:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:12:43.220Z",
+        "shipmentNumber": "CF-2026-00042",
+        "savedAt": "2026-11-29T14:13:31.069Z",
+        "fields": {
+          "customer": "PT Bahtera Sentosa Distribusi",
+          "container": "FICU8601115",
+          "origin": "Port Fern",
+          "destination": "Port Lumen",
+          "eta": "2026-12-28T04:10:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O1-2",
+      "slot": 1,
+      "mode": "manual",
+      "practice": false,
+      "pair": "lurus-1",
+      "layoutFamily": 0,
+      "rotationDegrees": 0,
+      "file": "bill-O1-2.pdf",
+      "sha256": "693e3b90090cdcdc25b1a5b3b0b377129020d55c7fecdeebd380a0d9887d591d",
+      "documentNumber": "FBL-8612",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Harapan Agro Lestari",
+        "container": "FICU8601120",
+        "origin": "Port Lumen",
+        "destination": "Port Vale",
+        "eta": "2026-12-29T12:20:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:13:48.304Z",
+        "shipmentNumber": "CF-2026-00043",
+        "savedAt": "2026-11-29T14:14:43.925Z",
+        "fields": {
+          "customer": "PT Harapan Agro Lestari",
+          "container": "FICU8601120",
+          "origin": "Port Lumen",
+          "destination": "Port Vale",
+          "eta": "2026-12-29T05:20:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O1-3",
+      "slot": 1,
+      "mode": "ocr",
+      "practice": false,
+      "pair": "lurus-1",
+      "layoutFamily": 0,
+      "rotationDegrees": 0,
+      "file": "bill-O1-3.pdf",
+      "sha256": "4d12ded3cc257f3fe501044fa8df9252397bfbf3910660a571c22780c8798905",
+      "documentNumber": "FBL-8613",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Indah Kemasan Plastindo",
+        "container": "FICU8601136",
+        "origin": "Port Vale",
+        "destination": "Port Aster",
+        "eta": "2026-12-30T13:30:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:14:54.757Z",
+        "shipmentNumber": "CF-2026-00044",
+        "savedAt": "2026-11-29T14:15:20.849Z",
+        "fields": {
+          "customer": "PT Indah Kemasan Plastindo",
+          "container": "FICU8601136",
+          "origin": "Port Vale",
+          "destination": "Port Aster",
+          "eta": "2026-12-30T06:30:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O1-4",
+      "slot": 1,
+      "mode": "ocr",
+      "practice": false,
+      "pair": "lurus-2",
+      "layoutFamily": 1,
+      "rotationDegrees": 0,
+      "file": "bill-O1-4.pdf",
+      "sha256": "af6eff72a6008f8a94095f018082beecd6bfc6f2749db657fac9c5e548ef1ae1",
+      "documentNumber": "FBL-8614",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Delta Kopi Priangan",
+        "container": "FICU8601141",
+        "origin": "Port Aster",
+        "destination": "Port Lumen",
+        "eta": "2026-12-31T14:40:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:15:42.560Z",
+        "shipmentNumber": "CF-2026-00045",
+        "savedAt": "2026-11-29T14:16:14.831Z",
+        "fields": {
+          "customer": "PT Delta Kopi Priangan",
+          "container": "FICU8601141",
+          "origin": "Port Aster",
+          "destination": "Port Lumen",
+          "eta": "2026-12-31T07:40:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O1-5",
+      "slot": 1,
+      "mode": "manual",
+      "practice": false,
+      "pair": "lurus-2",
+      "layoutFamily": 1,
+      "rotationDegrees": 0,
+      "file": "bill-O1-5.pdf",
+      "sha256": "78235d616a319f3d9d141d15e6a7d2cb72eab5dad51c21caa101b905d9bdea95",
+      "documentNumber": "FBL-8615",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Elang Baja Mandiri",
+        "container": "FICU8601157",
+        "origin": "Port Fern",
+        "destination": "Port Vale",
+        "eta": "2027-01-01T10:50:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:16:23.196Z",
+        "shipmentNumber": "CF-2026-00046",
+        "savedAt": "2026-11-29T14:17:36.228Z",
+        "fields": {
+          "customer": "PT Elang Baja Mandiri",
+          "container": "FICU8601157",
+          "origin": "Port Vern",
+          "destination": "Port Vale",
+          "eta": "2027-01-01T03:50:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O1-6",
+      "slot": 1,
+      "mode": "manual",
+      "practice": false,
+      "pair": "miring",
+      "layoutFamily": 2,
+      "rotationDegrees": 4,
+      "file": "bill-O1-6.pdf",
+      "sha256": "2e0791b6a32decdafc34ae48c076be75407b5f5d9d13a832d0da58ba31db3566",
+      "documentNumber": "FBL-8616",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Fajar Tekstil Indah",
+        "container": "FICU8601162",
+        "origin": "Port Lumen",
+        "destination": "Port Aster",
+        "eta": "2027-01-02T11:00:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:17:48.687Z",
+        "shipmentNumber": "CF-2026-00047",
+        "savedAt": "2026-11-29T14:18:47.427Z",
+        "fields": {
+          "customer": "PT Fajar Tekstil Indah",
+          "container": "FICU8601162",
+          "origin": "Port Lumen",
+          "destination": "Port Aster",
+          "eta": "2027-01-02T04:00:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O1-7",
+      "slot": 1,
+      "mode": "ocr",
+      "practice": false,
+      "pair": "miring",
+      "layoutFamily": 2,
+      "rotationDegrees": 4,
+      "file": "bill-O1-7.pdf",
+      "sha256": "1ad5e34c64cba41ee3a41b4d40d31bf374ae39f4d8f7b5870731df2f795f6994",
+      "documentNumber": "FBL-8617",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Jepara Kriya Furnitur",
+        "container": "FICU8601178",
+        "origin": "Port Vale",
+        "destination": "Port Fern",
+        "eta": "2027-01-03T12:10:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:19:04.539Z",
+        "shipmentNumber": "CF-2026-00048",
+        "savedAt": "2026-11-29T14:19:30.375Z",
+        "fields": {
+          "customer": "PT Jepara Kriya Furnitur",
+          "container": "FICU8601178",
+          "origin": "Port Vale",
+          "destination": "Port Fern",
+          "eta": "2027-01-03T05:10:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O2-0",
+      "slot": 2,
+      "mode": "ocr",
+      "practice": true,
+      "pair": "latihan",
+      "layoutFamily": 0,
+      "rotationDegrees": 0,
+      "file": "bill-O2-0.pdf",
+      "sha256": "1ce041aeda31fed8d2d54405a4c95503a7ff385ea0961800940fc59b24db483b",
+      "documentNumber": "FBL-8620",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Arunika Niaga Sejahtera",
+        "container": "FICU8601202",
+        "origin": "Port Aster",
+        "destination": "Port Fern",
+        "eta": "2026-12-27T10:00:00+07:00"
+      },
+      "recorded": {
+        "status": "not-recorded",
+        "startedAt": "2026-11-29T14:20:37.907Z",
+        "closedAt": "2026-11-29T14:23:37.086Z"
+      }
+    },
+    {
+      "id": "O2-1",
+      "slot": 2,
+      "mode": "manual",
+      "practice": true,
+      "pair": "latihan",
+      "layoutFamily": 0,
+      "rotationDegrees": 0,
+      "file": "bill-O2-1.pdf",
+      "sha256": "bd2b941d162198bf587d2fbacb271ce18175ca37b894023d9deb58ef41e638ed",
+      "documentNumber": "FBL-8621",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Bahtera Sentosa Distribusi",
+        "container": "FICU8601218",
+        "origin": "Port Fern",
+        "destination": "Port Lumen",
+        "eta": "2026-12-28T11:10:00+07:00"
+      },
+      "recorded": {
+        "status": "not-recorded",
+        "startedAt": "2026-11-29T14:23:40.375Z",
+        "closedAt": "2026-11-29T14:25:08.621Z"
+      }
+    },
+    {
+      "id": "O2-2",
+      "slot": 2,
+      "mode": "ocr",
+      "practice": false,
+      "pair": "lurus-1",
+      "layoutFamily": 0,
+      "rotationDegrees": 0,
+      "file": "bill-O2-2.pdf",
+      "sha256": "79fdd07d8bf32fe6215a073c50fbff48fecf8ef0c90e385eebcb07c826852ef0",
+      "documentNumber": "FBL-8622",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Harapan Agro Lestari",
+        "container": "FICU8601223",
+        "origin": "Port Lumen",
+        "destination": "Port Vale",
+        "eta": "2026-12-29T12:20:00+07:00"
+      },
+      "recorded": {
+        "status": "wrong-account",
+        "startedAt": "2026-11-29T14:25:11.379Z",
+        "closedAt": "2026-11-29T14:27:35.359Z"
+      },
+      "recovered": {
+        "status": "draft",
+        "creatorSlot": 1,
+        "shipmentNumber": "CF-2026-00051",
+        "startedAt": "2026-11-29T14:25:11.379Z",
+        "savedAt": "2026-11-29T14:25:33.710Z",
+        "fields": {
+          "customer": "PT Harapan Agro Lestari",
+          "container": "FICU8601223",
+          "origin": "Port Lumen",
+          "destination": "Port Vale",
+          "eta": "2026-12-29T05:20:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O2-3",
+      "slot": 2,
+      "mode": "manual",
+      "practice": false,
+      "pair": "lurus-1",
+      "layoutFamily": 0,
+      "rotationDegrees": 0,
+      "file": "bill-O2-3.pdf",
+      "sha256": "24e64a7894bf2ef45755ec3f2839d54c484cfa6f7dd73d8318334155d89eb39c",
+      "documentNumber": "FBL-8623",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Indah Kemasan Plastindo",
+        "container": "FICU8601239",
+        "origin": "Port Vale",
+        "destination": "Port Aster",
+        "eta": "2026-12-30T13:30:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:27:37.075Z",
+        "shipmentNumber": "CF-2026-00052",
+        "savedAt": "2026-11-29T14:28:16.257Z",
+        "fields": {
+          "customer": "PT Indah Kemasan Plastindo",
+          "container": "FICU8601239",
+          "origin": "Port Vale",
+          "destination": "Port Aster",
+          "eta": "2026-12-30T06:30:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O2-4",
+      "slot": 2,
+      "mode": "manual",
+      "practice": false,
+      "pair": "lurus-2",
+      "layoutFamily": 1,
+      "rotationDegrees": 0,
+      "file": "bill-O2-4.pdf",
+      "sha256": "45f60a91fc2fc2f9ab0b7a6f2024a571c947e3b7ee489a524c0fda35e53f54f4",
+      "documentNumber": "FBL-8624",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Delta Kopi Priangan",
+        "container": "FICU8601244",
+        "origin": "Port Aster",
+        "destination": "Port Lumen",
+        "eta": "2026-12-31T14:40:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:28:28.948Z",
+        "shipmentNumber": "CF-2026-00053",
+        "savedAt": "2026-11-29T14:29:00.044Z",
+        "fields": {
+          "customer": "PT Delta Kopi Priangan",
+          "container": "FICU8601244",
+          "origin": "Port Aster",
+          "destination": "Port Lumen",
+          "eta": "2026-12-13T07:40:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O2-5",
+      "slot": 2,
+      "mode": "ocr",
+      "practice": false,
+      "pair": "lurus-2",
+      "layoutFamily": 1,
+      "rotationDegrees": 0,
+      "file": "bill-O2-5.pdf",
+      "sha256": "c5f4e77ada9ab8ab970acd8a76f6bd13528805777b5bd3afcafbfaf299dbc520",
+      "documentNumber": "FBL-8625",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Elang Baja Mandiri",
+        "container": "FICU8601250",
+        "origin": "Port Fern",
+        "destination": "Port Vale",
+        "eta": "2027-01-01T10:50:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:29:06.160Z",
+        "shipmentNumber": "CF-2026-00054",
+        "savedAt": "2026-11-29T14:29:22.069Z",
+        "fields": {
+          "customer": "PT Elang Baja Mandiri",
+          "container": "FICU8601250",
+          "origin": "Port Fern",
+          "destination": "Port Vale",
+          "eta": "2027-01-01T03:50:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O2-6",
+      "slot": 2,
+      "mode": "ocr",
+      "practice": false,
+      "pair": "miring",
+      "layoutFamily": 2,
+      "rotationDegrees": 4,
+      "file": "bill-O2-6.pdf",
+      "sha256": "d179fc6b306c398452a53cdfdacca855a729b9cbdf2a7eac11be35cfd0d56244",
+      "documentNumber": "FBL-8626",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Fajar Tekstil Indah",
+        "container": "FICU8601265",
+        "origin": "Port Lumen",
+        "destination": "Port Aster",
+        "eta": "2027-01-02T11:00:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:29:29.136Z",
+        "shipmentNumber": "CF-2026-00055",
+        "savedAt": "2026-11-29T14:30:03.405Z",
+        "fields": {
+          "customer": "PT Fajar Tekstil Indah",
+          "container": "FICU8601265",
+          "origin": "Port Lumen",
+          "destination": "Port Aster",
+          "eta": "2027-01-02T04:00:00.000Z"
+        }
+      }
+    },
+    {
+      "id": "O2-7",
+      "slot": 2,
+      "mode": "manual",
+      "practice": false,
+      "pair": "miring",
+      "layoutFamily": 2,
+      "rotationDegrees": 4,
+      "file": "bill-O2-7.pdf",
+      "sha256": "a3324e5b092762f9e73ea19129da7b41b799aa7fd8cf44cc7ffc95535ac03a54",
+      "documentNumber": "FBL-8627",
+      "documentDate": "2026-11-29",
+      "groundTruth": {
+        "customer": "PT Jepara Kriya Furnitur",
+        "container": "FICU8601270",
+        "origin": "Port Vale",
+        "destination": "Port Fern",
+        "eta": "2027-01-03T12:10:00+07:00"
+      },
+      "recorded": {
+        "status": "draft",
+        "startedAt": "2026-11-29T14:30:11.569Z",
+        "shipmentNumber": "CF-2026-00056",
+        "savedAt": "2026-11-29T14:30:59.489Z",
+        "fields": {
+          "customer": "PT Jepara Kriya Furnitur",
+          "container": "FICU8601270",
+          "origin": "Port Vale",
+          "destination": "Port Fern",
+          "eta": "2027-01-03T05:10:00.000Z"
+        }
+      }
+    }
+  ]
+}
