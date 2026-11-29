@@ -10,7 +10,7 @@ import unicodedata
 import pymupdf
 from PIL import Image, ImageOps
 
-from .deskew import deskew_image
+from .deskew import DESKEW_CONFIG, deskew_image
 from .schema import Fields, Line
 
 MAX_BYTES = 2 * 1024 * 1024
@@ -37,9 +37,11 @@ def check_size(width: float, height: float) -> None:
 def ocr(image: Image.Image, page: int, *, deskew: bool = False) -> list[Line]:
     source = io.BytesIO()
     gray = ImageOps.autocontrast(ImageOps.grayscale(image))
-    if deskew:
-        gray = deskew_image(gray, max_edge=MAX_EDGE, max_pixels=MAX_PIXELS)
-    gray.save(source, "PNG")
+    prepared = deskew_image(gray, max_edge=MAX_EDGE, max_pixels=MAX_PIXELS) if deskew else gray
+    if prepared is gray:
+        gray.save(source, "PNG")
+    else:
+        prepared.save(source, "PNG", compress_level=DESKEW_CONFIG["rotatedPngCompression"])
     raw = subprocess.run(
         ["tesseract", "stdin", "stdout", "-l", "eng", "--psm", "6", "tsv"],
         input=source.getvalue(),

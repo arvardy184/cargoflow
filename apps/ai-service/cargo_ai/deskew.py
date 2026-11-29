@@ -11,6 +11,7 @@ DESKEW_CONFIG = {
     "searchStepDegrees": 0.5,
     "minCorrectionDegrees": 1.0,
     "minProjectionGain": 1.08,
+    "rotatedPngCompression": 1,
 }
 
 
