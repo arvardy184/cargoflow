@@ -27,3 +27,5 @@ All layouts, names, container identifiers and booking references are generated f
 ## Proposed pilot
 
 With a consenting operations team, sample redacted bills across carriers, languages, layouts and scan devices. Reserve entire sources and later dates for evaluation. Have two reviewers independently transcribe critical fields, adjudicate disagreements and record review time. Compare manual entry with assisted review in a randomized crossover design. Track wrong-party and wrong-container assignments separately from harmless formatting differences. Run in shadow mode, measure review time and residual errors, and agree on field-specific acceptance thresholds before considering any automatic approval.
+
+The synthetic follow-up pilot measured both workflows using the local demo. [Sprint 3 pilot results and reproduction](SPRINT_3_PILOT.md)
