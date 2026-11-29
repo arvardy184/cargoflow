@@ -8,6 +8,7 @@ DESKEW_VERSION = "deskew-v1"
 DESKEW_CONFIG = {
     "sampleMaxEdge": 384,
     "maxCorrectionDegrees": 6,
+    "coarseStepDegrees": 1,
     "searchStepDegrees": 0.5,
     "minCorrectionDegrees": 1.0,
     "minProjectionGain": 1.08,
@@ -34,20 +35,20 @@ def correction_angle(image: Image.Image) -> float:
     if not initial:
         return 0
 
-    best_angle, best_score = 0.0, initial
-    step = DESKEW_CONFIG["searchStepDegrees"]
     maximum = DESKEW_CONFIG["maxCorrectionDegrees"]
-    steps = int(maximum / step)
-    for index in range(-steps, steps + 1):
-        if index == 0:
-            continue
-        angle = index * step
-        score = projection_score(edges, angle)
-        if score > best_score:
-            best_angle, best_score = angle, score
+    scores = {0.0: initial}
+    for degree in range(-maximum, maximum + 1, DESKEW_CONFIG["coarseStepDegrees"]):
+        if degree != 0:
+            scores[float(degree)] = projection_score(edges, degree)
+    coarse = max(scores, key=scores.__getitem__)
+    step = DESKEW_CONFIG["searchStepDegrees"]
+    for angle in (coarse - step, coarse + step):
+        if abs(angle) < maximum:
+            scores[angle] = projection_score(edges, angle)
+    best_angle = max(scores, key=scores.__getitem__)
     if (
         not DESKEW_CONFIG["minCorrectionDegrees"] <= abs(best_angle) < maximum
-        or best_score < initial * DESKEW_CONFIG["minProjectionGain"]
+        or scores[best_angle] < initial * DESKEW_CONFIG["minProjectionGain"]
     ):
         return 0
     return best_angle
