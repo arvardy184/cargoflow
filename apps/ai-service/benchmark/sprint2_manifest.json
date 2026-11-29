@@ -1,0 +1,1858 @@
+{
+  "version": "fictional-bol-v2.0",
+  "seed": 62711,
+  "records": [
+    {
+      "file": "bill-1000.pdf",
+      "sha256": "ce0b1aa751374edb7ce5754eb8b85596aece0b12cd5ee7d99493caf0b26a406c",
+      "family": "breakwater",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1000",
+        "shipperName": "Fictional Finch 12",
+        "consigneeName": "Fictional Wren 10",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010002"
+        ],
+        "grossWeight": "6118",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-21",
+        "estimatedDeliveryAt": "2031-07-05T06:20:00Z"
+      }
+    },
+    {
+      "file": "bill-1001.jpeg",
+      "sha256": "5f4007e432d849c6ddad122ebe94d44bca4b0f97de668096d19de210b1c870a9",
+      "family": "breakwater",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1001",
+        "shipperName": "Fictional Finch 0",
+        "consigneeName": "Fictional Wren 0",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010018",
+          "FICU2010012"
+        ],
+        "grossWeight": "7749",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-22",
+        "estimatedDeliveryAt": "2031-07-19T04:40:00Z"
+      }
+    },
+    {
+      "file": "bill-1002.jpeg",
+      "sha256": "ce2ecc2a498fa0d94852c34abce0a4c20e191635fe9359909d7713aa07abf846",
+      "family": "breakwater",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1002",
+        "shipperName": "Fictional Finch 1",
+        "consigneeName": "Fictional Wren 1",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010023"
+        ],
+        "grossWeight": "14201",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-23",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1003.jpeg",
+      "sha256": "b8af32168b9fb7200f742988c15aeddacbe8ff7e665d2335b1e20c34c46c6a53",
+      "family": "breakwater",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1003",
+        "shipperName": "Fictional Finch 2",
+        "consigneeName": "Fictional Wren 2",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010039"
+        ],
+        "grossWeight": "4085",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-24",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1004.pdf",
+      "sha256": "3abd7c7cb386259e7a8838c80f8da104d3a98dd0be0201924e28fd0bed4f5184",
+      "family": "breakwater",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1004",
+        "shipperName": "Fictional Finch 3",
+        "consigneeName": "Fictional Wren 3",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010044"
+        ],
+        "grossWeight": "7210",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-25",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1005.pdf",
+      "sha256": "d4eb49b63cd42adc1bfaeaa99304b94ec86ce2007abe90370dba4d32c38aea51",
+      "family": "breakwater",
+      "split": "development",
+      "media": "text",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1005",
+        "shipperName": "Fictional Finch 4",
+        "consigneeName": "Fictional Wren 4",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010050"
+        ],
+        "grossWeight": "2051",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-26",
+        "estimatedDeliveryAt": "2031-07-10T10:55:00Z"
+      }
+    },
+    {
+      "file": "bill-1006.pdf",
+      "sha256": "e8b77595b47e91ecb9970002895c1abf3447be0052dc9617a1dfc3bead4645be",
+      "family": "breakwater",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1006",
+        "shipperName": "Fictional Finch 5",
+        "consigneeName": "Fictional Wren 5",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010065"
+        ],
+        "grossWeight": "7566",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-27",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1007.pdf",
+      "sha256": "b1c249641297ecfd4cfb2abe431b2a197109d5081333cc2dd7c990bf12cbb867",
+      "family": "breakwater",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1007",
+        "shipperName": "Fictional Finch 6",
+        "consigneeName": "Fictional Wren 6",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010070"
+        ],
+        "grossWeight": "17067",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-28",
+        "estimatedDeliveryAt": "2031-07-27T18:55:00Z"
+      }
+    },
+    {
+      "file": "bill-1008.jpeg",
+      "sha256": "65fd5a680fb010a00f46f5a10f57a481a607130032454f2ffdedde0afbe8c3e0",
+      "family": "breakwater",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1008",
+        "shipperName": "Fictional Finch 7",
+        "consigneeName": "Fictional Wren 7",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010087",
+          "FICU2010080"
+        ],
+        "grossWeight": "2851",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-01",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1009.jpeg",
+      "sha256": "2e2ae0120e82c0d10fb1261819785447eda6f3a37ebf8209848a26af18432e47",
+      "family": "breakwater",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1009",
+        "shipperName": "Fictional Finch 8",
+        "consigneeName": "Fictional Wren 8",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010091"
+        ],
+        "grossWeight": "8894",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-02",
+        "estimatedDeliveryAt": "2031-07-17T12:20:00Z"
+      }
+    },
+    {
+      "file": "bill-1010.pdf",
+      "sha256": "a7432ea4d668bf60392438382a8c3e455b2eecea03125bed8b83091449ec5934",
+      "family": "breakwater",
+      "split": "development",
+      "media": "text",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1010",
+        "shipperName": "Fictional Finch 9",
+        "consigneeName": "Fictional Wren 9",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010105"
+        ],
+        "grossWeight": "3152",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-03",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1011.png",
+      "sha256": "d4848f34e67992a30bbcc24ea2c8447f021914687b311d5584365ba42f6f8b8f",
+      "family": "breakwater",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1011",
+        "shipperName": "Fictional Finch 10",
+        "consigneeName": "Fictional Wren 10",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010110"
+        ],
+        "grossWeight": "9965",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-04",
+        "estimatedDeliveryAt": "2031-07-22T10:40:00Z"
+      }
+    },
+    {
+      "file": "bill-1012.png",
+      "sha256": "775d0e67ac7305c8e0225bb1008a57c6a60c5491f7ba17aa9daf25f78a393eaf",
+      "family": "breakwater",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1012",
+        "shipperName": "Fictional Finch 11",
+        "consigneeName": "Fictional Wren 0",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010126"
+        ],
+        "grossWeight": "1963",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-05",
+        "estimatedDeliveryAt": "2031-07-22T15:40:00Z"
+      }
+    },
+    {
+      "file": "bill-1013.png",
+      "sha256": "cf67ee6c5a4bdfec30762d23436b2642fbb55fe6fc84357c3fe06ab8162fd17d",
+      "family": "breakwater",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1013",
+        "shipperName": "Fictional Finch 12",
+        "consigneeName": "Fictional Wren 1",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010131"
+        ],
+        "grossWeight": "11426",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-06",
+        "estimatedDeliveryAt": "2031-07-23T09:20:00Z"
+      }
+    },
+    {
+      "file": "bill-1014.png",
+      "sha256": "091080c20e41e25c8c13d143e235a715cc89055bd3b833f8b5193da2e57059cd",
+      "family": "breakwater",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1014",
+        "shipperName": "Fictional Finch 0",
+        "consigneeName": "Fictional Wren 2",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010147"
+        ],
+        "grossWeight": "4564",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-07",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1015.jpeg",
+      "sha256": "035701b4167275a2636b38e3fce0d0a9ca5f91e67818c6a3794a2cecc696dd83",
+      "family": "breakwater",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1015",
+        "shipperName": "Fictional Finch 1",
+        "consigneeName": "Fictional Wren 3",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010152",
+          "FICU2010157"
+        ],
+        "grossWeight": "18492",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-08",
+        "estimatedDeliveryAt": "2031-07-21T05:40:00Z"
+      }
+    },
+    {
+      "file": "bill-1016.png",
+      "sha256": "04f26e9474032d44ec76af5575ddd8e6c9f399503ef29dd1451b2173b274c29e",
+      "family": "breakwater",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1016",
+        "shipperName": "Fictional Finch 2",
+        "consigneeName": "Fictional Wren 4",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010168"
+        ],
+        "grossWeight": "3990",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-09",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1017.png",
+      "sha256": "ff165142bc3d3a35c6b1c6229bda9bddf528889d5182474066352b8602274054",
+      "family": "breakwater",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1017",
+        "shipperName": "Fictional Finch 3",
+        "consigneeName": "Fictional Wren 5",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010174"
+        ],
+        "grossWeight": "2490",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-10",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1018.pdf",
+      "sha256": "877a435f371d21b32edc4ed3f08bc153208dc7252e508385ba8f7336f1c52ff7",
+      "family": "breakwater",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1018",
+        "shipperName": "Fictional Finch 4",
+        "consigneeName": "Fictional Wren 6",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010189"
+        ],
+        "grossWeight": "3201",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-11",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1019.pdf",
+      "sha256": "631186465b757481f6e2d7e0dcd42e98916b4860bac5d53123578687daf44a12",
+      "family": "breakwater",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1019",
+        "shipperName": "Fictional Finch 5",
+        "consigneeName": "Fictional Wren 7",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010194"
+        ],
+        "grossWeight": "12261",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-12",
+        "estimatedDeliveryAt": "2031-07-24T08:05:00Z"
+      }
+    },
+    {
+      "file": "bill-1020.png",
+      "sha256": "d10a66def8dd8a944a77429d81258283449ab13621375d7aba53afc8e68fcbe9",
+      "family": "sound",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1020",
+        "shipperName": "Fictional Finch 6",
+        "consigneeName": "Fictional Wren 8",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010208"
+        ],
+        "grossWeight": "18754",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-13",
+        "estimatedDeliveryAt": "2031-07-14T07:00:00Z"
+      }
+    },
+    {
+      "file": "bill-1021.jpeg",
+      "sha256": "9cd64d0d8a0ee7f8aa64b8fb714630b1d8e1122db69a70a2058e99757f5b3da6",
+      "family": "sound",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1021",
+        "shipperName": "Fictional Finch 7",
+        "consigneeName": "Fictional Wren 9",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010213"
+        ],
+        "grossWeight": "7168",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-14",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1022.jpeg",
+      "sha256": "70b2c572b9e35c6ff8758ba6e786184733db5b6eff911cb4051f021b962f7fe4",
+      "family": "sound",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1022",
+        "shipperName": "Fictional Finch 8",
+        "consigneeName": "Fictional Wren 10",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010229",
+          "FICU2010223"
+        ],
+        "grossWeight": "12019",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-15",
+        "estimatedDeliveryAt": "2031-07-16T20:15:00Z"
+      }
+    },
+    {
+      "file": "bill-1023.pdf",
+      "sha256": "6f1ae8edea0e17185c4c4be93abd4eca0f934f8ebec4b37b6f28bbcdee20553b",
+      "family": "sound",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1023",
+        "shipperName": "Fictional Finch 9",
+        "consigneeName": "Fictional Wren 0",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010234"
+        ],
+        "grossWeight": "19205",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-16",
+        "estimatedDeliveryAt": "2031-07-19T15:30:00Z"
+      }
+    },
+    {
+      "file": "bill-1024.jpeg",
+      "sha256": "19c40b5904d84f64e2637acfb505732bb1a18f98fd77dde22a9536c599d4e741",
+      "family": "sound",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1024",
+        "shipperName": "Fictional Finch 10",
+        "consigneeName": "Fictional Wren 1",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010240"
+        ],
+        "grossWeight": "8292",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-17",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1025.png",
+      "sha256": "258d09c96566e125a46532070ee1f6425afdc5c6b6d60d544e2094c3465e8211",
+      "family": "sound",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1025",
+        "shipperName": "Fictional Finch 11",
+        "consigneeName": "Fictional Wren 2",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010255"
+        ],
+        "grossWeight": "22193",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-18",
+        "estimatedDeliveryAt": "2031-07-07T01:50:00Z"
+      }
+    },
+    {
+      "file": "bill-1026.pdf",
+      "sha256": "ed2ad0ee11332c6ae010c701ef58f354b5b1ea92e5cbfb4f693c7b73ffcbd070",
+      "family": "sound",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1026",
+        "shipperName": "Fictional Finch 12",
+        "consigneeName": "Fictional Wren 3",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010261"
+        ],
+        "grossWeight": "1661",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-19",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1027.jpeg",
+      "sha256": "06d743d622ef015c9a8f2a91327700ccb0046078d5314d75664177568a0f4e87",
+      "family": "sound",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1027",
+        "shipperName": "Fictional Finch 0",
+        "consigneeName": "Fictional Wren 4",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010276"
+        ],
+        "grossWeight": "22558",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-20",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1028.png",
+      "sha256": "288d6805938c46dd8fcdaaff66655f6ae0bed11714f20c1872eb2e2027863526",
+      "family": "sound",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1028",
+        "shipperName": "Fictional Finch 1",
+        "consigneeName": "Fictional Wren 5",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010281"
+        ],
+        "grossWeight": "18953",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-21",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1029.jpeg",
+      "sha256": "684b111348acb6f63792c6e6aa806f0e851e068ab017726390d61bae1c533b71",
+      "family": "sound",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1029",
+        "shipperName": "Fictional Finch 2",
+        "consigneeName": "Fictional Wren 6",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010297",
+          "FICU2010291"
+        ],
+        "grossWeight": "15157",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-22",
+        "estimatedDeliveryAt": "2031-07-02T13:45:00Z"
+      }
+    },
+    {
+      "file": "bill-1030.pdf",
+      "sha256": "401953f70ba2349377e70196f08926cb3a7367f649ad4d85e4b59efb255d5d35",
+      "family": "sound",
+      "split": "development",
+      "media": "text",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1030",
+        "shipperName": "Fictional Finch 3",
+        "consigneeName": "Fictional Wren 7",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010300"
+        ],
+        "grossWeight": "4066",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-23",
+        "estimatedDeliveryAt": "2031-07-23T16:00:00Z"
+      }
+    },
+    {
+      "file": "bill-1031.pdf",
+      "sha256": "97d183fe15830e1fdf683fa3149bea1e5b3808461abb1fe084ca29bc909d3e99",
+      "family": "sound",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1031",
+        "shipperName": "Fictional Finch 4",
+        "consigneeName": "Fictional Wren 8",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010316"
+        ],
+        "grossWeight": "5646",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-24",
+        "estimatedDeliveryAt": "2031-07-20T16:35:00Z"
+      }
+    },
+    {
+      "file": "bill-1032.pdf",
+      "sha256": "ca6be89e022ccb3c6cfdae0c67071e2ca607b7e6e49836a33f114d7635a51764",
+      "family": "sound",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1032",
+        "shipperName": "Fictional Finch 5",
+        "consigneeName": "Fictional Wren 9",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010321"
+        ],
+        "grossWeight": "9349",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-25",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1033.pdf",
+      "sha256": "03b28d1ad05ade216e11a2ff02016a66242b90fd6aaeb188a98da08798272cf7",
+      "family": "sound",
+      "split": "development",
+      "media": "text",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1033",
+        "shipperName": "Fictional Finch 6",
+        "consigneeName": "Fictional Wren 10",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010337"
+        ],
+        "grossWeight": "1361",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-26",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1034.png",
+      "sha256": "13f9476377b596c3fa009277915ff26527f53e1eb138711ff545449bdb145ebc",
+      "family": "sound",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1034",
+        "shipperName": "Fictional Finch 7",
+        "consigneeName": "Fictional Wren 0",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010342"
+        ],
+        "grossWeight": "18870",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-27",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1035.jpeg",
+      "sha256": "d7543842da980007daa41c3ebf72b1156bb31b5e2d391bc9657b5191196b3d57",
+      "family": "sound",
+      "split": "development",
+      "media": "jpeg",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1035",
+        "shipperName": "Fictional Finch 8",
+        "consigneeName": "Fictional Wren 1",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010359"
+        ],
+        "grossWeight": "6602",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-28",
+        "estimatedDeliveryAt": "2031-07-10T08:00:00Z"
+      }
+    },
+    {
+      "file": "bill-1036.pdf",
+      "sha256": "cd86a6fbfa080e211e3058515fb23199fb67d43d7078f41b5b5137e1d2c84fab",
+      "family": "sound",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1036",
+        "shipperName": "Fictional Finch 9",
+        "consigneeName": "Fictional Wren 2",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010363",
+          "FICU2010368"
+        ],
+        "grossWeight": "22513",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-01",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1037.png",
+      "sha256": "fc4b7956175ac3aebeb5d59d99091c79f0a7926eeb246dcebec0fa389df04db1",
+      "family": "sound",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1037",
+        "shipperName": "Fictional Finch 10",
+        "consigneeName": "Fictional Wren 3",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010379"
+        ],
+        "grossWeight": "10253",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-02",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1038.pdf",
+      "sha256": "f55d02119fa210da2d71ee6ed2fc71db9157d9195e5bb4f78bc4dcd49f2b3770",
+      "family": "sound",
+      "split": "development",
+      "media": "scan-pdf",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1038",
+        "shipperName": "Fictional Finch 11",
+        "consigneeName": "Fictional Wren 4",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010384"
+        ],
+        "grossWeight": "18190",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-03",
+        "estimatedDeliveryAt": "2031-07-03T05:30:00Z"
+      }
+    },
+    {
+      "file": "bill-1039.png",
+      "sha256": "c0a7b5dbfaaf1cc50f2dc07c30b6db0554b8ca106bf65cf294ea577954cbf007",
+      "family": "sound",
+      "split": "development",
+      "media": "png",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1039",
+        "shipperName": "Fictional Finch 12",
+        "consigneeName": "Fictional Wren 5",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010390"
+        ],
+        "grossWeight": "19539",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-04",
+        "estimatedDeliveryAt": "2031-07-14T10:25:00Z"
+      }
+    },
+    {
+      "file": "bill-1040.jpeg",
+      "sha256": "1d21c0ae820213645f8bccbb17ba8be93d4fd890517e08e3e1d135bb66910f3a",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1040",
+        "shipperName": "Fictional Finch 0",
+        "consigneeName": "Fictional Wren 6",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010403"
+        ],
+        "grossWeight": "9143",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-05",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1041.png",
+      "sha256": "459e048fd1e26c86d111ef2a5b9c3277c29d47fe415d48792f37dc33a74965f3",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1041",
+        "shipperName": "Fictional Finch 1",
+        "consigneeName": "Fictional Wren 7",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010419"
+        ],
+        "grossWeight": "14368",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-06",
+        "estimatedDeliveryAt": "2031-07-08T16:20:00Z"
+      }
+    },
+    {
+      "file": "bill-1042.pdf",
+      "sha256": "e29c6ebc8e95974468dd7588c35406edb0060e24581eafe4da2a5b635aed8dc0",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1042",
+        "shipperName": "Fictional Finch 2",
+        "consigneeName": "Fictional Wren 8",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010424"
+        ],
+        "grossWeight": "1483",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-07",
+        "estimatedDeliveryAt": "2031-07-26T12:10:00Z"
+      }
+    },
+    {
+      "file": "bill-1043.png",
+      "sha256": "36fc120458f68ff0b921537ae517de65814d1d65018249f69d061190f848d17b",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1043",
+        "shipperName": "Fictional Finch 3",
+        "consigneeName": "Fictional Wren 9",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010430",
+          "FICU2010434"
+        ],
+        "grossWeight": "17567",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-08",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1044.png",
+      "sha256": "6f13f6ab32a04e77e8bba24ff7f0e4e8185268031f0c19cfdfe7611871e6927b",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1044",
+        "shipperName": "Fictional Finch 4",
+        "consigneeName": "Fictional Wren 10",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010446"
+        ],
+        "grossWeight": "18417",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-09",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1045.pdf",
+      "sha256": "b39aa14a4484b11a5c5cc634572aa1ade65a2e77ee0e66bb27878f0bf8dc4a28",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "text",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1045",
+        "shipperName": "Fictional Finch 5",
+        "consigneeName": "Fictional Wren 0",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010450"
+        ],
+        "grossWeight": "10553",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-10",
+        "estimatedDeliveryAt": "2031-07-19T18:30:00Z"
+      }
+    },
+    {
+      "file": "bill-1046.jpeg",
+      "sha256": "b1582c90fcfd265304cc4dca28d3d4038ef80ec2449a12cd7c5f179baca4cb74",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1046",
+        "shipperName": "Fictional Finch 6",
+        "consigneeName": "Fictional Wren 1",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010466"
+        ],
+        "grossWeight": "40",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-11",
+        "estimatedDeliveryAt": "2031-07-27T18:20:00Z"
+      }
+    },
+    {
+      "file": "bill-1047.pdf",
+      "sha256": "67981fbaa6ff8b1bf492dfbca487c3011632f76e3b2be4f18123111666cf52e6",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1047",
+        "shipperName": "Fictional Finch 7",
+        "consigneeName": "Fictional Wren 2",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010471"
+        ],
+        "grossWeight": "22716",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-12",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1048.jpeg",
+      "sha256": "7dd7d8522cc9c13dd7af8db000d7dfe29c2401a93245714156d6b411ac72fd8f",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1048",
+        "shipperName": "Fictional Finch 8",
+        "consigneeName": "Fictional Wren 3",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010487"
+        ],
+        "grossWeight": "4890",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-13",
+        "estimatedDeliveryAt": "2031-07-24T08:30:00Z"
+      }
+    },
+    {
+      "file": "bill-1049.png",
+      "sha256": "41c85163210d8c869817dbe26ec35e0c41b5232f143c9473d79edda1184d3a95",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1049",
+        "shipperName": "Fictional Finch 9",
+        "consigneeName": "Fictional Wren 4",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010492"
+        ],
+        "grossWeight": "20696",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-14",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1050.png",
+      "sha256": "0aed43c3576facec3be9658176bd1880e0a0a1cb3d6c4c0d9e071c2f856e45c8",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1050",
+        "shipperName": "Fictional Finch 10",
+        "consigneeName": "Fictional Wren 5",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010506",
+          "FICU2010500"
+        ],
+        "grossWeight": "1741",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-15",
+        "estimatedDeliveryAt": "2031-07-02T01:50:00Z"
+      }
+    },
+    {
+      "file": "bill-1051.jpeg",
+      "sha256": "0ec2e8261019cba15e8ec3c272223b82e4c7900d01141cb1b29d324eb788b8f8",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1051",
+        "shipperName": "Fictional Finch 11",
+        "consigneeName": "Fictional Wren 6",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010511"
+        ],
+        "grossWeight": "436",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-16",
+        "estimatedDeliveryAt": "2031-07-24T17:55:00Z"
+      }
+    },
+    {
+      "file": "bill-1052.jpeg",
+      "sha256": "9a3dcce2f0e589be7045bb5ec0997a14805e34cc088dfcac031955fd948dc31a",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1052",
+        "shipperName": "Fictional Finch 12",
+        "consigneeName": "Fictional Wren 7",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010527"
+        ],
+        "grossWeight": "18978",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-17",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1053.jpeg",
+      "sha256": "7b54815a491ed824301807272d39e0fbf78173ce9613bd954e6afce9093def65",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1053",
+        "shipperName": "Fictional Finch 0",
+        "consigneeName": "Fictional Wren 8",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010533"
+        ],
+        "grossWeight": "18530",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-18",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1054.pdf",
+      "sha256": "dcad4becb9631d2c13be82847da764d086d5275c5cec6e329e2a9ad371cc3aa0",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1054",
+        "shipperName": "Fictional Finch 1",
+        "consigneeName": "Fictional Wren 9",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010548"
+        ],
+        "grossWeight": "17367",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-19",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1055.pdf",
+      "sha256": "e4b4569699a84a5e4c7b01da00c7ceef7946c65f0c690521dc940e25ee734195",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1055",
+        "shipperName": "Fictional Finch 2",
+        "consigneeName": "Fictional Wren 10",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010553"
+        ],
+        "grossWeight": "9876",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-20",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1056.png",
+      "sha256": "7889f2128494e867fc2386417dfaefb51d8f7c4c3c617388381d02bba126fcee",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1056",
+        "shipperName": "Fictional Finch 3",
+        "consigneeName": "Fictional Wren 0",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010569"
+        ],
+        "grossWeight": "1680",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-21",
+        "estimatedDeliveryAt": "2031-07-09T19:30:00Z"
+      }
+    },
+    {
+      "file": "bill-1057.pdf",
+      "sha256": "1f3d82c6940cb6cff86697d7766f8567a003fbc1bc70679468ca485f6bc4abaa",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1057",
+        "shipperName": "Fictional Finch 4",
+        "consigneeName": "Fictional Wren 1",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010574",
+          "FICU2010579"
+        ],
+        "grossWeight": "11790",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-22",
+        "estimatedDeliveryAt": "2031-07-14T19:25:00Z"
+      }
+    },
+    {
+      "file": "bill-1058.pdf",
+      "sha256": "728ee882b5460918ee7397e6482cc7be4998b4b2fdac1211ef21b765557eeb82",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1058",
+        "shipperName": "Fictional Finch 5",
+        "consigneeName": "Fictional Wren 2",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010580"
+        ],
+        "grossWeight": "17645",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-23",
+        "estimatedDeliveryAt": "2031-07-20T02:25:00Z"
+      }
+    },
+    {
+      "file": "bill-1059.pdf",
+      "sha256": "b57abdf82d1f4694be196176b62d134dc026a5d12ba2992a897de0a3d9089488",
+      "family": "harbor",
+      "split": "heldout",
+      "media": "text",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1059",
+        "shipperName": "Fictional Finch 6",
+        "consigneeName": "Fictional Wren 3",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010595"
+        ],
+        "grossWeight": "9250",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-24",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1060.pdf",
+      "sha256": "b10e3a016aa89c8b3ddfc2fd43125dfd0b1afe0bd7734b10fc3b3aa5ed2c5e5e",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1060",
+        "shipperName": "Fictional Finch 7",
+        "consigneeName": "Fictional Wren 4",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010609"
+        ],
+        "grossWeight": "20015",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-25",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1061.pdf",
+      "sha256": "eb29dcebc3f1e8b35f691d2762b60043e1f0e6936e9f92ea5ec873e398577004",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1061",
+        "shipperName": "Fictional Finch 8",
+        "consigneeName": "Fictional Wren 5",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010614"
+        ],
+        "grossWeight": "16647",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-26",
+        "estimatedDeliveryAt": "2031-07-12T22:55:00Z"
+      }
+    },
+    {
+      "file": "bill-1062.pdf",
+      "sha256": "529251f065fe4badd880900dddc038d83d1869793f0d6682ccf7bf31325c2318",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1062",
+        "shipperName": "Fictional Finch 9",
+        "consigneeName": "Fictional Wren 6",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010621"
+        ],
+        "grossWeight": "4966",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-27",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1063.png",
+      "sha256": "06d011abd40df9c17d49d831a06f1d5375e88771b3f3077502463c4ffdf8f547",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1063",
+        "shipperName": "Fictional Finch 10",
+        "consigneeName": "Fictional Wren 7",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010635"
+        ],
+        "grossWeight": "14555",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-28",
+        "estimatedDeliveryAt": "2031-07-17T10:10:00Z"
+      }
+    },
+    {
+      "file": "bill-1064.png",
+      "sha256": "9ee6834784b7222aeba9374f2b1a1f3cdba7f9360143ff8cd4542e1d8bc31205",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1064",
+        "shipperName": "Fictional Finch 11",
+        "consigneeName": "Fictional Wren 8",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010640",
+          "FICU2010645"
+        ],
+        "grossWeight": "13571",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-01",
+        "estimatedDeliveryAt": "2031-07-18T07:00:00Z"
+      }
+    },
+    {
+      "file": "bill-1065.pdf",
+      "sha256": "92642136c88b336fcc2369c75d485dd2a0f8e91de1316162c5d3143cdf5f8a76",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1065",
+        "shipperName": "Fictional Finch 12",
+        "consigneeName": "Fictional Wren 9",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010656"
+        ],
+        "grossWeight": "2122",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-02",
+        "estimatedDeliveryAt": "2031-07-11T13:30:00Z"
+      }
+    },
+    {
+      "file": "bill-1066.pdf",
+      "sha256": "39b6ed2984a2f89680c09a01b89bef27f42549230bee434aeb46e6b6a2e09c7b",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "text",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1066",
+        "shipperName": "Fictional Finch 0",
+        "consigneeName": "Fictional Wren 10",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010661"
+        ],
+        "grossWeight": "2783",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-03",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1067.jpeg",
+      "sha256": "f3fdd19cfcb3edb49fc5f4f99ef210dd7fb824319e43c3bc4b8226434f8c53d7",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1067",
+        "shipperName": "Fictional Finch 1",
+        "consigneeName": "Fictional Wren 0",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010677"
+        ],
+        "grossWeight": "318",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-04",
+        "estimatedDeliveryAt": "2031-07-20T03:45:00Z"
+      }
+    },
+    {
+      "file": "bill-1068.jpeg",
+      "sha256": "fcd5be70b6c0ea0f15acd4c4203bdda29452bac7ee96d1bb0bd0556439d897b0",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1068",
+        "shipperName": "Fictional Finch 2",
+        "consigneeName": "Fictional Wren 1",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010682"
+        ],
+        "grossWeight": "5764",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-05",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1069.pdf",
+      "sha256": "b1519438f26cc9dde98517f7cb361a3da77fe8d078fb03098c0b6b4f5ea033e4",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1069",
+        "shipperName": "Fictional Finch 3",
+        "consigneeName": "Fictional Wren 2",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010698"
+        ],
+        "grossWeight": "22778",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-06",
+        "estimatedDeliveryAt": "2031-07-12T23:25:00Z"
+      }
+    },
+    {
+      "file": "bill-1070.jpeg",
+      "sha256": "25fe62a2983bf71798265012f138d896b828cc8ed504cb326f96ff44c3542052",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1070",
+        "shipperName": "Fictional Finch 4",
+        "consigneeName": "Fictional Wren 3",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010701"
+        ],
+        "grossWeight": "19616",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-07",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1071.pdf",
+      "sha256": "6f6ad5a6eab406ed181c284a935cdc72cd30f075d3ea81532f187ff6101b1903",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "scan-pdf",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1071",
+        "shipperName": "Fictional Finch 5",
+        "consigneeName": "Fictional Wren 4",
+        "originPort": "Port Fern",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010718",
+          "FICU2010711"
+        ],
+        "grossWeight": "14628",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-08",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1072.jpeg",
+      "sha256": "dff96f8ad191bdf30d208e273902fa6e22216d2c3e49f6b19c5a80bf4102fbb7",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1072",
+        "shipperName": "Fictional Finch 6",
+        "consigneeName": "Fictional Wren 5",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010722"
+        ],
+        "grossWeight": "18599",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-09",
+        "estimatedDeliveryAt": "2031-07-27T16:40:00Z"
+      }
+    },
+    {
+      "file": "bill-1073.png",
+      "sha256": "bde4a5a96de745c8af3dc72ddbb253b5834c5ed42700c56e3884794c19ab3126",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": 0,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1073",
+        "shipperName": "Fictional Finch 7",
+        "consigneeName": "Fictional Wren 6",
+        "originPort": "Port Aster",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010738"
+        ],
+        "grossWeight": "10861",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-10",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1074.pdf",
+      "sha256": "7643c0154e8131ff0bc56ac4e26bc1b89c2a0df4232ee673ae62e7f790e537a0",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "text",
+      "angleDegrees": 0,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1074",
+        "shipperName": "Fictional Finch 8",
+        "consigneeName": "Fictional Wren 7",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010743"
+        ],
+        "grossWeight": "22232",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-11",
+        "estimatedDeliveryAt": "2031-07-25T12:25:00Z"
+      }
+    },
+    {
+      "file": "bill-1075.png",
+      "sha256": "396c6d72920f80e4dd88071033710be3a9417e3867731a2140587efc32793c0c",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": 5,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1075",
+        "shipperName": "Fictional Finch 9",
+        "consigneeName": "Fictional Wren 8",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010759"
+        ],
+        "grossWeight": "22494",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-12",
+        "estimatedDeliveryAt": "2031-07-06T21:25:00Z"
+      }
+    },
+    {
+      "file": "bill-1076.png",
+      "sha256": "373f9a4eec9c644c33944ba7604e0fe6b67df77b032fc4ba71ce6b3d261296cb",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1076",
+        "shipperName": "Fictional Finch 10",
+        "consigneeName": "Fictional Wren 9",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Fern",
+        "containerNumbers": [
+          "FICU1010764"
+        ],
+        "grossWeight": "5479",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-13",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1077.jpeg",
+      "sha256": "4ecb62e2e02e1515a118e2919242b665fb3e890b5a38f65082d0034f80d7440c",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": 5,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1077",
+        "shipperName": "Fictional Finch 11",
+        "consigneeName": "Fictional Wren 10",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Aster",
+        "containerNumbers": [
+          "FICU1010770"
+        ],
+        "grossWeight": "6614",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-14",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1078.png",
+      "sha256": "a2229b1096677787986e1dc3446ef4525aab760c9447064bb52d122ed257acd9",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "png",
+      "angleDegrees": -4,
+      "etaPresent": false,
+      "gold": {
+        "documentNumber": "FBL-1078",
+        "shipperName": "Fictional Finch 12",
+        "consigneeName": "Fictional Wren 0",
+        "originPort": "Port Vale",
+        "destinationPort": "Port Lumen",
+        "containerNumbers": [
+          "FICU1010785",
+          "FICU2010780"
+        ],
+        "grossWeight": "19500",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-15",
+        "estimatedDeliveryAt": null
+      }
+    },
+    {
+      "file": "bill-1079.jpeg",
+      "sha256": "ce78ed33ccd17d6fe620a6e2e9f5f35ca55b8ddbea63da5424b81a9c41077f83",
+      "family": "estuary",
+      "split": "heldout",
+      "media": "jpeg",
+      "angleDegrees": -4,
+      "etaPresent": true,
+      "gold": {
+        "documentNumber": "FBL-1079",
+        "shipperName": "Fictional Finch 0",
+        "consigneeName": "Fictional Wren 1",
+        "originPort": "Port Lumen",
+        "destinationPort": "Port Vale",
+        "containerNumbers": [
+          "FICU1010790"
+        ],
+        "grossWeight": "13893",
+        "weightUnit": "KG",
+        "documentDate": "2031-05-16",
+        "estimatedDeliveryAt": "2031-07-19T23:40:00Z"
+      }
+    }
+  ]
+}
