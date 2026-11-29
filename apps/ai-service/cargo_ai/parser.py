@@ -10,10 +10,12 @@ import unicodedata
 import pymupdf
 from PIL import Image, ImageOps
 
+from .deskew import DESKEW_CONFIG, deskew_image
 from .schema import Fields, Line
 
 MAX_BYTES = 2 * 1024 * 1024
 MAX_PAGES = 5
+MAX_EDGE = 8000
 MAX_PIXELS = 8_000_000
 MAX_LINES = 600
 MIME = {
@@ -28,13 +30,18 @@ def normalize(text: str) -> str:
 
 
 def check_size(width: float, height: float) -> None:
-    if min(width, height) <= 0 or max(width, height) > 8000 or width * height > MAX_PIXELS:
+    if min(width, height) <= 0 or max(width, height) > MAX_EDGE or width * height > MAX_PIXELS:
         raise ValueError("Page dimensions exceed limit")
 
 
-def ocr(image: Image.Image, page: int) -> list[Line]:
+def ocr(image: Image.Image, page: int, *, deskew: bool = False) -> list[Line]:
     source = io.BytesIO()
-    ImageOps.autocontrast(ImageOps.grayscale(image)).save(source, "PNG")
+    gray = ImageOps.autocontrast(ImageOps.grayscale(image))
+    prepared = deskew_image(gray, max_edge=MAX_EDGE, max_pixels=MAX_PIXELS) if deskew else gray
+    if prepared is gray:
+        gray.save(source, "PNG")
+    else:
+        prepared.save(source, "PNG", compress_level=DESKEW_CONFIG["rotatedPngCompression"])
     raw = subprocess.run(
         ["tesseract", "stdin", "stdout", "-l", "eng", "--psm", "6", "tsv"],
         input=source.getvalue(),
@@ -78,7 +85,7 @@ def render(page: pymupdf.Page, scale: float) -> Image.Image:
     return Image.frombytes("RGB", (pix.width, pix.height), pix.samples)
 
 
-def read_pages(data: bytes, mime: str) -> tuple[list[Line], int, str]:
+def read_pages(data: bytes, mime: str, *, deskew: bool = False) -> tuple[list[Line], int, str]:
     if len(data) > MAX_BYTES or mime not in MIME or not data.startswith(MIME[mime]):
         raise ValueError("Unsupported signature or file size")
     if mime != "application/pdf":
@@ -87,7 +94,7 @@ def read_pages(data: bytes, mime: str) -> tuple[list[Line], int, str]:
             if getattr(img, "n_frames", 1) != 1:
                 raise ValueError("Animated images are unsupported")
             img = ImageOps.exif_transpose(img)
-            lines = ocr(img, 1)
+            lines = ocr(img, 1, deskew=deskew)
             preview = thumbnail(img)
             pages = 1
     else:
@@ -109,7 +116,7 @@ def read_pages(data: bytes, mime: str) -> tuple[list[Line], int, str]:
                         if (line := normalize(raw))
                     )
                 else:
-                    lines.extend(ocr(render(page, 2), n))
+                    lines.extend(ocr(render(page, 2), n, deskew=deskew))
     if len(lines) > MAX_LINES or sum(len(line.text) for line in lines) > 48_000:
         raise ValueError("Too much text")
     return lines, pages, preview

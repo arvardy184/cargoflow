@@ -14,4 +14,5 @@ apps/ai-service/generated
 apps/ai-service/uv.lock
 # Byte-stable serialized outputs from the benchmark commands
 apps/ai-service/benchmark/manifest.json
+apps/ai-service/benchmark/sprint2_manifest.json
 docs/research/results
