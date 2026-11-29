@@ -44,6 +44,8 @@ async def process(
         except TimeoutError:
             raise HTTPException(408, "Upload deadline exceeded") from None
         allowed = ["PATH", "LANG", "TESSDATA_PREFIX", "SSL_CERT_FILE"]
+        if mode == "baseline":
+            allowed.append("AI_OCR_PREPROCESSING")
         if mode == "llm":
             allowed += ["LLM_ENDPOINT", "LLM_MODEL", "LLM_API_KEY", "HTTPS_PROXY", "NO_PROXY"]
         proc = await asyncio.create_subprocess_exec(
