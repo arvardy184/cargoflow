@@ -187,3 +187,26 @@ Every error has the same body:
 | `onTimeDeliveryRate` | `round(onTimeDelivered / delivered × 100, 1)`; `null` when nothing is delivered |
 | `attention`          | Not delivered and ETA < now + 48h, soonest first (max 10 listed, `total` = all) |
 | `recentActivity`     | Last 8 status events                                                            |
+
+## Documents
+
+An authenticated OPERATIONS user can act on their own documents. ADMIN can act on any document. An inaccessible ID returns 404. All document actions use the ordinary cookie or bearer token. An upload is a multipart request with one field named `file`.
+
+| Method and path under /api/documents | Body or query                                                       | Result                                                                                        |
+| ------------------------------------ | ------------------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| POST /                               | PDF, PNG or JPEG, 2 MiB maximum                                     | Uploaded metadata and version 1                                                               |
+| GET /                                | page, pageSize                                                      | Scoped paginated inbox                                                                        |
+| GET /:id                             | —                                                                   | Fields, page evidence, field findings, registry matches, warnings, review history and version |
+| GET /:id/file                        | —                                                                   | Authenticated original attachment                                                             |
+| GET /:id/preview                     | —                                                                   | First-page JPEG after successful processing                                                   |
+| POST /:id/process                    | version                                                             | Claims upload or retry, then returns REVIEW_REQUIRED or FAILED with details                   |
+| PATCH /:id/review                    | version, fields                                                     | Saves a complete corrected field snapshot                                                     |
+| POST /:id/approve                    | version                                                             | Approves the stored snapshot after validation                                                 |
+| POST /:id/reject                     | version                                                             | Rejects a bill awaiting review                                                                |
+| POST /:id/draft                      | version, customerId, containerNumber, estimatedDeliveryAt if absent | Links exactly one DRAFT shipment                                                              |
+
+`fields` requires all ten keys. Use strings or null for documentNumber, shipperName, consigneeName, originPort, destinationPort, grossWeight, weightUnit, documentDate and estimatedDeliveryAt. Use a list of strings for containerNumbers. Required fields can remain missing during correction. Approval requires a bill number, both parties, two different ports, valid container numbers, positive gross weight, KG/LB/T and a valid document date. ETA is optional on the bill. Supply ISO timestamps with an explicit offset. Unknown request properties are rejected.
+
+Outdated versions, terminal transitions, duplicate digests and duplicate approved bill numbers yield 409. A failed process request returns the document in FAILED state so the reviewer can retry. Missing registry matches are advisory during review and prevent draft creation. Draft creation rejects an unavailable container, an unmatched actor-supplied selection and an absent or past shipment ETA.
+
+The internal parser exposes `GET /health` and `POST /internal/extract?mode=baseline` on the AI host. Send raw bytes with the declared MIME and a service bearer token. Mode selection for the operational API is server-configured. [Limits and recovery](research/AI_ARCHITECTURE.md)

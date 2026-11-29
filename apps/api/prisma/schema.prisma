@@ -34,6 +34,7 @@ enum AuditEntityType {
   SHIPMENT
   CUSTOMER
   CONTAINER
+  DOCUMENT
 }
 
 enum AuditAction {
@@ -51,6 +52,7 @@ model User {
   createdAt    DateTime @default(now()) @db.DateTime(3)
   updatedAt    DateTime @updatedAt @db.DateTime(3)
 
+  documents        Document[]
   shipmentsCreated Shipment[]      @relation("ShipmentCreatedBy")
   shipmentEvents   ShipmentEvent[]
   auditLogs        AuditLog[]
@@ -96,6 +98,7 @@ model Shipment {
   customer  Customer        @relation(fields: [customerId], references: [id], onDelete: Restrict)
   container Container       @relation(fields: [containerId], references: [id], onDelete: Restrict)
   createdBy User            @relation("ShipmentCreatedBy", fields: [createdById], references: [id], onDelete: Restrict)
+  document  Document?
   events    ShipmentEvent[]
 
   // Overdue filter and dashboard aggregation: WHERE status <> 'DELIVERED' AND estimatedDeliveryAt < NOW()
@@ -144,4 +147,42 @@ model AuditLog {
 model SequenceCounter {
   name  String @id @db.VarChar(50)
   value Int
+}
+
+enum DocumentStatus {
+  UPLOADED
+  PROCESSING
+  REVIEW_REQUIRED
+  APPROVED
+  REJECTED
+  FAILED
+}
+
+model Document {
+  id             String         @id @default(cuid()) @db.VarChar(30)
+  filename       String         @db.VarChar(120)
+  mime           String         @db.VarChar(30)
+  digest         String         @unique @db.Char(64)
+  approvedNumber String?        @unique @db.VarChar(200)
+  status         DocumentStatus @default(UPLOADED)
+  version        Int            @default(1)
+  extraction     Json?
+  reviewed       Json?
+  failure        String?        @db.VarChar(200)
+  uploaderId     String         @db.VarChar(30)
+  shipmentId     String?        @unique @db.VarChar(30)
+  createdAt      DateTime       @default(now()) @db.DateTime(3)
+  updatedAt      DateTime       @updatedAt @db.DateTime(3)
+  uploader       User           @relation(fields: [uploaderId], references: [id], onDelete: Restrict)
+  shipment       Shipment?      @relation(fields: [shipmentId], references: [id], onDelete: Restrict)
+  file           DocumentFile?
+
+  @@index([uploaderId, createdAt])
+}
+
+model DocumentFile {
+  documentId String   @id @db.VarChar(30)
+  original   Bytes    @db.MediumBlob
+  preview    Bytes?   @db.MediumBlob
+  document   Document @relation(fields: [documentId], references: [id], onDelete: Cascade)
 }

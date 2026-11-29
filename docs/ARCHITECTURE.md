@@ -232,3 +232,7 @@ are never logged.
 **Not production-ready as-is:** no CSRF token (relies on SameSite=Lax), no token revocation or
 refresh, IP-based throttling in memory (per instance), no Content-Security-Policy on the web app,
 no account lockout, and no secrets manager. Demo credentials exist for development only.
+
+## Document intelligence
+
+The Documents module calls an authenticated FastAPI service and retains operational ownership of review, registry matching and draft creation. Original bytes and the raster preview live in a separate private MySQL table. Each versioned change appends an audit record. Draft creation reuses the shipment service's READ COMMITTED transaction path. [AI architecture](research/AI_ARCHITECTURE.md) · [ADR 0004](ADR/0004-document-review-boundary.md)

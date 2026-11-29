@@ -1,16 +1,37 @@
 # CargoFlow — Entity Relationship Diagram
 
-Generated from `apps/api/prisma/schema.prisma` (migration `20261125050748_init`). All timestamps
+Generated from `apps/api/prisma/schema.prisma` (through migration `20261128000100_document_intelligence`). All timestamps
 are `DATETIME(3)` in UTC. Ids are CUIDs (`VARCHAR(30)`).
 
 ```mermaid
 erDiagram
+  User ||--o{ Document : uploads
+  Document ||--|| DocumentFile : stores
+  Document |o--o| Shipment : "produces one draft"
   User ||--o{ Shipment : "creates (createdById)"
   User ||--o{ ShipmentEvent : "changes (changedById)"
   User ||--o{ AuditLog : "acts (actorId)"
   Customer ||--o{ Shipment : "owns (customerId)"
   Container ||--o{ Shipment : "carries (containerId)"
   Shipment ||--o{ ShipmentEvent : "has history (cascade)"
+
+  Document {
+    varchar30 id PK
+    varchar30 uploaderId FK
+    varchar30 shipmentId UK,FK
+    char64 digest UK
+    varchar200 approvedNumber UK
+    enum status
+    int version
+    json extraction
+    json reviewed
+  }
+
+  DocumentFile {
+    varchar30 documentId PK,FK
+    mediumblob original
+    mediumblob preview
+  }
 
   User {
     varchar30 id PK
@@ -69,7 +90,7 @@ erDiagram
   AuditLog {
     varchar30 id PK
     varchar30 actorId FK
-    enum entityType "SHIPMENT | CUSTOMER | CONTAINER"
+    enum entityType "SHIPMENT | CUSTOMER | CONTAINER | DOCUMENT"
     varchar30 entityId "polymorphic, no FK"
     enum action "CREATE | UPDATE | STATUS_CHANGE"
     json beforeData "nullable"
@@ -115,3 +136,5 @@ that MySQL can't declare. See [ARCHITECTURE.md](ARCHITECTURE.md#transaction-and-
 | Delivery performance  | `ON_TIME` if `actualDeliveryAt ≤ estimatedDeliveryAt`, else `LATE` (delivered only) |
 | Active shipments      | `BOOKED + IN_TRANSIT`                                                               |
 | On-time delivery rate | `round(onTimeDelivered / delivered × 100, 1)`, `null` when nothing is delivered     |
+
+The digest enforces unique original bytes. Nullable unique shipment and approved-number columns allow many unreviewed records. `AuditLog(entityType=DOCUMENT, entityId)` records actors, state transitions, corrected snapshots and draft selections. The immutable extraction retains source evidence.

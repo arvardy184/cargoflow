@@ -1,6 +1,16 @@
 'use client';
 
-import { Boxes, ClipboardList, LayoutDashboard, LogOut, Menu, Ship, Users, X } from 'lucide-react';
+import {
+  Boxes,
+  ClipboardList,
+  Files,
+  LayoutDashboard,
+  LogOut,
+  Menu,
+  Ship,
+  Users,
+  X,
+} from 'lucide-react';
 import Link from 'next/link';
 import { usePathname, useRouter } from 'next/navigation';
 import { useState } from 'react';
@@ -21,6 +31,7 @@ interface NavItem {
 const NAV: NavItem[] = [
   { href: '/dashboard', label: 'Dashboard', icon: LayoutDashboard },
   { href: '/shipments', label: 'Shipments', icon: Ship },
+  { href: '/documents', label: 'Documents', icon: Files },
   { href: '/customers', label: 'Customers', icon: Users },
   { href: '/containers', label: 'Containers', icon: Boxes },
   { href: '/audit-logs', label: 'Audit log', icon: ClipboardList, roles: ['ADMIN'] },

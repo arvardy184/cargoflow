@@ -1,0 +1,373 @@
+{
+  "datasetVersion": "fictional-bol-v1.1",
+  "extractionTimestamp": "2026-11-28T16:59:56.991792+00:00",
+  "sampleCount": 40,
+  "withFieldIssues": 11,
+  "withRouteDiscrepancies": 5,
+  "incorrectDespitePassingFieldChecks": 1,
+  "reviewCount": 40,
+  "samples": [
+    {
+      "file": "bill-060.pdf",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-061.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-062.jpeg",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-063.pdf",
+      "findings": [
+        "Invalid ISO 6346 number: FICU1000638"
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": false
+    },
+    {
+      "file": "bill-064.png",
+      "findings": [],
+      "discrepancy": [
+        "destinationPort"
+      ],
+      "expectedDiscrepancy": [
+        "destinationPort"
+      ],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-065.jpeg",
+      "findings": [
+        "ETA must be an ISO timestamp including a timezone."
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": false
+    },
+    {
+      "file": "bill-066.pdf",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-067.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-068.jpeg",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-069.pdf",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-070.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-071.jpeg",
+      "findings": [
+        "ETA must be an ISO timestamp including a timezone."
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": false
+    },
+    {
+      "file": "bill-072.pdf",
+      "findings": [
+        "Invalid ISO 6346 number: FICU1000725"
+      ],
+      "discrepancy": [
+        "destinationPort"
+      ],
+      "expectedDiscrepancy": [
+        "destinationPort"
+      ],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-073.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-074.jpeg",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-075.pdf",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-076.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-077.jpeg",
+      "findings": [
+        "ETA must be an ISO timestamp including a timezone."
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": false
+    },
+    {
+      "file": "bill-078.pdf",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-079.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-080.jpeg",
+      "findings": [],
+      "discrepancy": [
+        "destinationPort"
+      ],
+      "expectedDiscrepancy": [
+        "destinationPort"
+      ],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-081.pdf",
+      "findings": [
+        "Invalid ISO 6346 number: FICU1000812"
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-082.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-083.jpeg",
+      "findings": [
+        "ETA must be an ISO timestamp including a timezone."
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": false
+    },
+    {
+      "file": "bill-084.pdf",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-085.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": false
+    },
+    {
+      "file": "bill-086.jpeg",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-087.pdf",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-088.png",
+      "findings": [],
+      "discrepancy": [
+        "destinationPort"
+      ],
+      "expectedDiscrepancy": [
+        "destinationPort"
+      ],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-089.jpeg",
+      "findings": [
+        "ETA must be an ISO timestamp including a timezone."
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": false
+    },
+    {
+      "file": "bill-090.pdf",
+      "findings": [
+        "Invalid ISO 6346 number: FICU1000900"
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-091.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-092.jpeg",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-093.pdf",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-094.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-095.jpeg",
+      "findings": [
+        "ETA must be an ISO timestamp including a timezone."
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": false
+    },
+    {
+      "file": "bill-096.pdf",
+      "findings": [],
+      "discrepancy": [
+        "destinationPort"
+      ],
+      "expectedDiscrepancy": [
+        "destinationPort"
+      ],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-097.png",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-098.jpeg",
+      "findings": [],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    },
+    {
+      "file": "bill-099.pdf",
+      "findings": [
+        "Invalid ISO 6346 number: FICU1000999"
+      ],
+      "discrepancy": [],
+      "expectedDiscrepancy": [],
+      "route": "REVIEW_REQUIRED",
+      "exact": true
+    }
+  ]
+}

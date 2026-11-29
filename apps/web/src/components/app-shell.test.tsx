@@ -8,6 +8,7 @@ describe('visibleNav', () => {
     expect(visibleNav('OPERATIONS').map((i) => i.label)).toEqual([
       'Dashboard',
       'Shipments',
+      'Documents',
       'Customers',
       'Containers',
     ]);

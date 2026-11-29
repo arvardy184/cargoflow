@@ -19,6 +19,24 @@ env:
   WEB_ORIGIN: http://localhost:3000
 
 jobs:
+  document-intelligence:
+    name: Python extraction, OCR and metrics
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: apps/ai-service
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@v6
+      - run: sudo apt-get update && sudo apt-get install -y tesseract-ocr
+      - run: uv sync --frozen
+      - run: uv run --frozen ruff check cargo_ai benchmark tests
+      - run: uv run --frozen ruff format --check cargo_ai benchmark tests
+      - run: uv run --frozen pytest -q
+
   quality:
     name: Format, lint, typecheck, unit tests, build
     runs-on: ubuntu-latest
@@ -85,6 +103,7 @@ jobs:
           --health-interval=5s --health-timeout=5s --health-retries=30
     env:
       DATABASE_URL: mysql://cargoflow:cargoflow_ci@127.0.0.1:3306/cargoflow
+      AI_SERVICE_TOKEN: ci-only-internal-extraction-test-credential
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -97,6 +116,15 @@ jobs:
       - run: pnpm --filter @cargoflow/api db:seed
       - run: pnpm build
       - run: pnpm --filter @cargoflow/web exec playwright install --with-deps chromium
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: astral-sh/setup-uv@v6
+      - run: |
+          cd apps/ai-service
+          uv sync --frozen
+          uv run --frozen uvicorn cargo_ai.api:app --host 127.0.0.1 --port 8000 > /tmp/cargoflow-ai.log 2>&1 &
+          curl --retry 20 --retry-all-errors --retry-delay 1 -fsS http://127.0.0.1:8000/health
       - run: pnpm test:e2e
         env:
           CI: 'true'
